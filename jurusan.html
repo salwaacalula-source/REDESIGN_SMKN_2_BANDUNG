@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jurusan — SMK Negeri 2 Bandung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="jurusan">
+<div id="site-header"></div>
+<main>
+<div class="phead"><div class="wrap"><div class="crumb">Beranda › Program Keahlian</div><h1>7 Kompetensi Keahlian SMK Negeri 2 Bandung</h1><p>Pilih bidang keahlian sesuai minat dan bakat Anda: mulai dari Teknik Mesin presisi, Teknologi Informasi, hingga Desain Komunikasi Visual &amp; Animasi.</p></div></div>
+<div class="wrap" style="padding-top:24px">
+  <div class="card filter">
+    <div><label>Cari Kompetensi Keahlian</label><input id="q" placeholder="Contoh: Pemesinan, PPLG, DKV..."></div>
+    <div><label>Filter Bidang</label><select id="bidang"><option value="">Semua Bidang (7)</option><option>Teknik Mesin</option><option>Teknologi Informasi</option><option>Desain &amp; Kreatif</option></select></div>
+  </div>
+  <div class="tabs" id="tabs"></div>
+  <div class="grid2" id="jurGrid"></div>
+
+  <div class="card form" id="konsultasi">
+    <h2>Konsultasi Pemilihan Jurusan &amp; Info SPMB</h2>
+    <p>Untuk calon siswa &amp; orang tua yang membutuhkan informasi daya tampung, mata pelajaran kejuruan, atau syarat kesehatan jurusan.</p>
+    <form id="kform">
+      <div class="row">
+        <div><label>Nama Calon Siswa / Orang Tua</label><input id="nama" value="Raka Pratama"><div class="hint">Sesuai ijazah SMP/MTs atau KK</div></div>
+        <div><label>Kompetensi Keahlian yang Diminati</label><select id="minat"></select><div class="hint">Anda dapat mengubah pilihan kapan saja</div></div>
+      </div>
+      <label>Pertanyaan Seputar Jurusan / SPMB</label>
+      <textarea id="tanya" rows="4" placeholder="Apakah ada syarat khusus atau tes minat bakat untuk jurusan PPLG dan DKV?"></textarea>
+      <div class="hint">Tim Humas membalas maksimal 1×24 jam kerja</div>
+      <div class="opts"><label><input type="radio" checked> Balas via Email / WhatsApp</label><label><input type="checkbox" checked> Kirimkan juga brosur jadwal SPMB 2026</label></div>
+      <button class="btn b-na" type="submit">Kirim Pertanyaan →</button>
+      <div class="toast" id="toast">Pertanyaan terkirim. Tim Humas akan membalas maksimal 1×24 jam kerja.</div>
+    </form>
+  </div>
+  <div style="height:24px"></div>
+  <div class="banner" data-banner></div>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/components.js"></script>
+<script src="assets/js/jurusan.js"></script>
+</body>
+</html>
